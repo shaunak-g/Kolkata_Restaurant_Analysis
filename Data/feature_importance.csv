@@ -1,0 +1,8 @@
+feature,importance,model
+cost,0.021791366188127548,With votes (R2 0.26)
+log_votes,0.5130806864179271,With votes (R2 0.26)
+locality_grp,0.03654656681954316,With votes (R2 0.26)
+cuisine_grp,-0.019750066759633624,With votes (R2 0.26)
+cost,0.16825415216016065,Without votes (R2 0.09)
+locality_grp,0.07783945740690977,Without votes (R2 0.09)
+cuisine_grp,0.011479534708925886,Without votes (R2 0.09)
