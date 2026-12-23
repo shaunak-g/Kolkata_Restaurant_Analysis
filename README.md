@@ -42,9 +42,9 @@ rating were analysed. [Add the Kaggle link here.]
 - The data is a single snapshot of the platform.
 
 ## Dashboard
-![Overview](Images/overview.png)
-![Value for Money](Images/value_for_money.png)
-![What Drives Ratings](Images/what_drives_ratings.png)
+![Overview](Images/Overview.png)
+![Value for Money](Images/Value_For_Money.png)
+![What Drives Ratings](Images/What_Drives_Ratings.png)
 
 ## Files
 - `Project(POWERBI).ipynb`: cleaning, value score and model
