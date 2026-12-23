@@ -43,8 +43,8 @@ rating were analysed. [Add the Kaggle link here.]
 
 ## Dashboard
 ![Overview](Images/Overview.png)
-![Value for Money](Images/Value_For_Money.png)
-![What Drives Ratings](Images/What_Drives_Ratings.png)
+![Value for Money](Images/Value For Money.png)
+![What Drives Ratings](Images/What_drives_rating.png)
 
 ## Files
 - `Project(POWERBI).ipynb`: cleaning, value score and model
